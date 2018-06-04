@@ -1,4 +1,4 @@
-[Predicate](Predicate Format String Syntax)
+[Predicate](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/Predicates/Articles/pSyntax.html)
 
 ### 使用谓词
 使用谓词来匹配某个特定的对象，或者从一个对象集中筛选出一个更小的集合。
